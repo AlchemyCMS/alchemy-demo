@@ -8,8 +8,16 @@ gem "alchemy-devise", "~> 8.4.1"
 gem "alchemy_i18n", "~> 8.4.1"
 gem "alchemy-sentry", "~> 2.0"
 
-# Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem "rails", "~> 8.1.4"
+# Only the Rails frameworks loaded in config/application.rb; the "rails"
+# meta-gem would also bundle Action Cable, Action Mailbox and Action Text.
+gem "railties", "~> 8.1.4"
+gem "actionmailer", "~> 8.1.4"
+gem "actionpack", "~> 8.1.4"
+gem "actionview", "~> 8.1.4"
+gem "activejob", "~> 8.1.4"
+gem "activemodel", "~> 8.1.4"
+gem "activerecord", "~> 8.1.4"
+gem "activestorage", "~> 8.1.4"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use Puma as the app server
