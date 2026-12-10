@@ -89,10 +89,13 @@ jobs:
         uses: ruby/setup-ruby@v1
         with:
           bundler-cache: true
-      - name: Setup SSH
-        uses: webfactory/ssh-agent@v0.10.0
+      - name: Join tailnet
+        uses: tailscale/github-action@v4
         with:
-          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci,tag:ci-alchemy
+          ping: alchemycms-dot-com
       - name: Deploy with Kamal
         id: deploy
         continue-on-error: true

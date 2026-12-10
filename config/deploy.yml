@@ -7,7 +7,11 @@ image: alchemycms/alchemy-demo
 # Deploy to these servers.
 servers:
   web:
-    - 49.13.10.173
+    - alchemycms-dot-com
+
+# Use a different ssh user than root
+ssh:
+  user: deploy
 
 # Enable SSL auto certification via Let's Encrypt.
 # If used with Cloudflare, set encryption mode in SSL/TLS setting to "Full".
