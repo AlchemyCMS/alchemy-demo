@@ -3,7 +3,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby "~> #{`cat .ruby-version`.chomp.tr("ruby-", "")}"
 
-gem "alchemy_cms", "~> 8.4.7"
+gem "alchemy_cms", "~> 8.4.8"
 gem "alchemy-devise", "~> 8.4.1"
 gem "alchemy_i18n", "~> 8.4.1"
 gem "alchemy-sentry", "~> 2.0"
@@ -21,7 +21,7 @@ gem "activestorage", "~> 8.1.4"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use Puma as the app server
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 # Propshaft asset pipeline: serves the Tailwind build, importmap JavaScript,
 # and Alchemy's prebuilt admin assets (Alchemy itself needs only importmap-rails)
 gem "propshaft", "~> 1.1"
@@ -65,6 +65,6 @@ group :production do
   gem "lograge", "~> 0.16"
 end
 
-gem "newrelic_rpm", "~> 10.9"
+gem "newrelic_rpm", "~> 10.10"
 
 gem "json", "< 4"
