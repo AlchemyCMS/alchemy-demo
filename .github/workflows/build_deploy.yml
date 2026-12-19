@@ -92,8 +92,8 @@ jobs:
       - name: Join tailnet
         uses: tailscale/github-action@v4
         with:
-          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
-          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          oauth-client-id: ${{ secrets.TS_OIDC_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OIDC_CLIENT_AUDIENCE_CLAIM }}
           tags: tag:ci,tag:ci-alchemy
           ping: alchemycms-dot-com
       - name: Deploy with Kamal
