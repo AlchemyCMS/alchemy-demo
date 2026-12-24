@@ -47,7 +47,7 @@ gem "dotenv-rails", "~> 3.1"
 gem "health_bit", "~> 0.2"
 
 # Deployment
-gem "kamal", "~> 2.0", require: false
+gem "kamal", "~> 2.13", require: false
 gem "thruster", "~> 0.1", require: false
 gem "connection_pool", "~> 3.0"  # Pin to 2.x for Rails RedisCacheStore compatibility
 
