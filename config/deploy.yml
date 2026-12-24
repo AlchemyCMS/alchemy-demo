@@ -18,7 +18,6 @@ ssh:
 proxy:
   ssl: true
   host: demo.alchemy-cms.com
-  app_port: 8080
   healthcheck:
     path: /healthz
     timeout: 60
