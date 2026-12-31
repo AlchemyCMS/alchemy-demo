@@ -3,7 +3,7 @@
 
 # Base images: https://github.com/blish/ruby-docker
 # Pinned by digest; Dependabot updates tag and digest weekly. Keep the Ruby version in sync with .ruby-version.
-FROM ghcr.io/blish/ruby:4.0.10-vips-build@sha256:6098d2a2db0362a50083579c88b37e34debc7332726addb5565e387c11332e98 AS build
+FROM ghcr.io/blish/ruby:4.0.10-vips-build@sha256:7c2e884406e4e98402f0a4d83853225e1cc09b3e66abcc6c09e5ed003faee5da AS build
 
 # Rails app lives here
 WORKDIR /rails
@@ -26,7 +26,7 @@ RUN bundle exec bootsnap precompile app/ lib/
 # Precompiling assets for production without requiring secret RAILS_MASTER_KEY
 RUN SECRET_KEY_BASE_DUMMY=1 ./bin/rails assets:precompile
 
-FROM ghcr.io/blish/ruby:4.0.10-vips@sha256:ddf29ddc6ef23dccebf9d950385a650d0ce98dfaf3e5f7dab0fc5a962b9f0009
+FROM ghcr.io/blish/ruby:4.0.10-vips@sha256:1b37eda25c51708503c263b08d318307273971ceae15a8dcad2240be5f7cb2b3
 WORKDIR /rails
 
 ENV BUNDLE_WITHOUT=development:test
